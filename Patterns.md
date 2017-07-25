@@ -1,6 +1,6 @@
 Patterns are functions with guards. They are similar to [Inform activities](http://inform7.com/learn/man/WI_18_1.html), Haskell [pattern matching](http://learnyouahaskell.com/syntax-in-functions), and when used for generating text, css stylesheets.
 
-While iffy supports some aspects of "object oriented programming", patterns its alternative to object methods.
+While iffy supports some aspects of "object oriented programming", patterns are its alternative to object methods.
 
 Patterns are identified by name, and a named pattern can have an arbitrary number of "rules" associated with it. A rule consists of guards ( boolean functions which determine whether the rule applies ), and an expression which can either generate a value or run a block of code. Rules are tried, one at a time, in a "most specific/most recent" order. The expression of the first rule to satisfy its guards decides the result of the pattern.
 
