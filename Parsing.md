@@ -43,7 +43,7 @@ Note: Inform has a pretty simple model where these synonyms all seem to act the 
 - drop all.
 note: exclude clothing unless specifying which objects, in which case it removes the clothing first.
 
-### [ ] Targeted scope: Multi-inside
+### [.] Targeted scope: Multi-inside
 - get coins from chest.
 note: the scope of the first object depends on the second object.
 
