@@ -5,50 +5,77 @@ IF games have a storied history and players and authors have expectations regard
 
 # Parser Features 
 
-Approximately in order of presumed importance:
+Approximately in order of presumed importance. Items which have some functionality within iffy are marked with a [.]
 
-* Extensible grammars to map input to action.
-    - "tokens" including specific and alternate words: in/into/inside
-    - "topics" series of arbitrary unmatched words
-    - "numbers" including digits and number words
-    - matching objects to implied verbs: "north" for "go north"
-* Selecting objects using one or more words:
-    - ex. look at the red apple
-* Disambiguation: if the parser cant fully determine which objects the player means to use, ask.
-    - ex. take apple. Do you mean the gala apple or the empire apple?
-* Actions which need two nouns.
-    - ex. lock door with key.
-* All: all/each/every/both/everything.
-note: inform has a pretty simple model where these synonyms all seem to act the same.
-    - ex. take all
-    - ex. take everything red
-*  Plurals
-it needs to be decided whether this is specifically for classes of objects, or if it includes the printed-plural-name of an object.
-    - ex. take apples.
-    - ex. take all apples.
-* Inventory scope: Multi-held
+### [.] Extensible grammars to map input to action.
+- "tokens" including specific and alternate words: in/into/inside
+- "topics" series of arbitrary unmatched words
+- "numbers" including digits and number words
+- matching objects to implied verbs: "north" for "go north"
+
+### [.] Object selection using one or more words.
+- look at the red apple
+
+### [.] Disambiguation.
+if the parser cant fully determine which objects the player means to use, ask.
+- take apple. Do you mean the gala apple or the empire apple?
+
+### [.] Actions with multiple nouns.
+- lock door with key.
+
+### [.] Selecting all objects within some scope.
+
+- take all
+- take everything red
+
+Common synonyms for "all" : all/each/every/both/everything.
+
+Note: Inform has a pretty simple model where these synonyms all seem to act the same. Iffy does the same.
+
+### [.] Plurals.
+
+- take apples.
+- take all apples.
+
+***TBD***: it needs to be decided whether this is specifically for classes of objects, or if it includes the printed-plural-name of an object.
+
+### [.] Inventory scope: Multi-held.
+- drop all.
 note: exclude clothing unless specifying which objects, in which case it removes the clothing first.
-    - ex. drop all.
-* Targeted scope: Multi-inside
-    - ex. get coins from chest.
-* Multi-except
+
+### [.] Targeted scope: Multi-inside
+- get coins from chest.
+note: the scope of the first object depends on the second object.
+
+### [ ] Multi-except.
 note: in inform, seems to imply "held" in all cases its used.
-    - ex. put everything into purse.
-    - ex. put everything onto shelf.
-* Satisfying constraints: esp. "preferably held"
-    - ex. eat apple. ( first taking the apple. ) crunch. 
-    - ex. drop cloak. (first taking the red cloak off) Dropped.
-* Attributes to designate items:
-unless there is a list of all attributes ( a hint that a word is an attribute ), this will involve queuing unknown words in the hope that they can be applied to a word that matches an object or objects.
-    - ex. take the lit torch.
-    - ex. an apple can be fresh or rotten. take the rotten apples. 
-* Repeat last action:
-    - ex. again/g 
-* Counted objects:
-    - ex. take 5 coins.
-    - ex. take three coins.
-* Singular from a plural
+
+- put everything into purse.
+- put everything onto shelf.
+
+### [ ] Satisfying constraints.
+
+esp. "preferably held"
+- eat apple. ( first taking the apple. ) crunch. 
+- drop cloak. (first taking the red cloak off) Dropped.
+
+### [ ] Attributes to designate items.
+
+Unless there is a list of all attributes ( a hint that a word is an attribute ), this will involve queuing unknown words in the hope that they can be applied to a word that matches an object or objects.
+
+- take the lit torch.
+- an apple can be fresh or rotten. take the rotten apples. 
+
+### [ ] Repeat last action.
+- again/g 
+
+### [ ] Counted objects.
+- take 5 coins.
+- take three coins.
+
+### [ ] Singular from a plural.
 note: inform does not support this.
+<<<<<<< HEAD
     - ex. take 1 apple.
 * Addressing other actors:
     - ex. Bob, turn on the tv.
@@ -81,6 +108,51 @@ note: inform does not support this.
     - ex. take all. drop all.
 * Random selection 
     - ex. take other; take another
+=======
+
+- take 1 apple.
+
+### [ ] Addressing other actors.
+- Bob, turn on the tv.
+- ask Bob for the remote.
+- me/myself, go north.
+
+### [ ] Article eating.
+- take a/an/the shirt. 
+
+### [ ] Articles and pronouns to designate scope.
+- At the moment, "it" means the coin, "him" is unset, "her" is unset, and "them" is unset.
+- look at it.
+- take bob's shirt.
+- examine my shirt.
+- examine that shirt.
+- steal his chewing gum.
+- ? take other coins.
+
+### [ ] Answer yes/no questions.
+
+### [ ] Select things from a printed menu.
+
+### [ ] Supplying obvious items.
+- take off ( the cloak )
+
+### [ ] Author control over certainty.
+- does the player mean taking the Eiffel tower, it is unlikely.
+
+### [ ] All except: exclude objects from lists of multiple objects.
+- take all apples except/but the red apple.
+
+### [ ] Multiple object groups: separated with commas or ands.
+- take apples, cider, and spare change. 
+
+### [ ] Multiple statements on a line. 
+- take all then drop all.
+- take all. drop all.
+
+### [ ] Random selection.
+- take other
+- take another
+>>>>>>> origin/master
 
 # Implementation notes
 
