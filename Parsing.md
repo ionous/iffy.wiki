@@ -66,6 +66,8 @@ note: inform does not support this.
     - ? ex. take other coins.
 * Answer yes/no questions.
 * Select things from a printed menu.
+* Consult: pass a series of unmatched words to an action for use.
+    - ex. ask bob about the endless sea of despair 
 * Supplying obvious items:
     - ex. take off ( the cloak )
 * Author control over certainty:
