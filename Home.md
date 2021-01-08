@@ -4,6 +4,12 @@ See the sidebar for various pages.
 
 # Progress
 
+## Jan 8, 2021 - Addendum 
+
+As part of writing the new commands, I had to migrate a lot of json story files. I looked for existing tools ( ex. [evanphx/jsonpatch](https://github.com/evanphx/json-patch) or [starcounter-jack](https://github.com/Starcounter-Jack/JSON-Patch) ) but they all seem geared towards transforming pre-defined paths, not expression matched hierarchical ones. So i created [my own](https://github.com/ionous/json-patch). 🙂 
+
+Maybe i just need to do more research, but i think that using json **path** with json **patch** might be a new technique.
+
 ## Jan 8, 2021
 
 Long been thinking that having a default rendering for the "code" parts of story file -- so that i don't have to worry about coming up with English-like display of code, and falling short on the Composer display and editing side of things. I've likewise been thinking that [Smalltalk](https://en.wikipedia.org/wiki/Smalltalk#Messages) syntax might be good. ( Even at the start of things whether the whole Composer should *be* Smalltalk. )  And, nicely that would allow [[Templates]] and the Composer to look similar. ( It's almost impossible to write templates right now, because it's not clear what any of the available functions and parameters are. )
