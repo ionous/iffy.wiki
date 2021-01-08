@@ -4,6 +4,8 @@ While iffy supports some aspects of "object oriented programming", patterns are 
 
 Patterns are identified by name, and a named pattern can have an arbitrary number of "rules" associated with it. A rule consists of guards ( boolean functions which determine whether the rule applies ), and an expression which can either generate a value or run a block of code. Rules are tried, one at a time, in a "most specific/most recent" order. The expression of the first rule to satisfy its guards decides the result of the pattern.
 
+Patterns evaluate in reverse order: preferring long filters, declared later.
+
 For instance, the following defines a pattern to decide on the factorial of a given number:
 
 ```golang
